@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Ritsu-cell/LeetCode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Ritsu-cell/LeetCode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Ritsu-cell/LeetCode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/Ritsu-cell/LeetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Ritsu-cell/LeetCode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Ritsu-cell/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/Ritsu-cell/LeetCode/tree/master/0412-fizz-buzz) |
@@ -437,4 +438,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Ritsu-cell/LeetCode/tree/master/0278-first-bad-version) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ritsu-cell/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
